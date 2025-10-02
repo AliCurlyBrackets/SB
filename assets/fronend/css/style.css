@@ -731,6 +731,19 @@ ul li,ul li a{
     margin-top: 30px;
 }
 
+.service{
+  display: block;
+}
+
+.Products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.Products .product-item img {
+  width: 100%;
+}
+
 swiper-container.mySwiper.Swipr_Categories swiper-slide{
   margin-right: 18px !important;
 }
