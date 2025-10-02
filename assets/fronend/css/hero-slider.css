@@ -1,0 +1,28 @@
+.Swiper_Hero {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+ .Swiper_Hero swiper-slide {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .Swiper_Hero swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  .overlay-slide {
+    position: relative;
+  }
+
+  .overlay-slide .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6); 
+  }
+
