@@ -1,8 +1,13 @@
-const swiperEl = document.querySelector('.Swipr_Categories');
-Object.assign(swiperEl, {
-  breakpoints: {
-    0: { slidesPerView: 2 },   // موبايل
-    768: { slidesPerView: 5 }  // تابلت وبي سي
-  }
+const toggleButton = document.querySelector(".navigation-toggle");
+const sidebarOverlay = document.querySelector(".sidebar-overlay");
+const listItems = document.querySelectorAll(".primary-navigation li");
+
+toggleButton.addEventListener("click", () => {
+	const isPressed = toggleButton.getAttribute("aria-pressed") === "true";
+	toggleButton.setAttribute("aria-pressed", !isPressed);
+
+	sidebarOverlay.classList.toggle("active", !isPressed);
+	sidebarOverlay.setAttribute("aria-hidden", isPressed);
+
+	listItems.forEach((item) => item.classList.toggle("active", !isPressed));
 });
-swiperEl.initialize();
