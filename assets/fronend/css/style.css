@@ -724,7 +724,7 @@ ul li,ul li a{
   }
 
   .Hero_Sections .hero-text p{
-    width: 480px;
+    width: 300px;
   }
 
   section.About_Us h3 {
@@ -732,7 +732,12 @@ ul li,ul li a{
 }
 
 swiper-container.mySwiper.Swipr_Categories swiper-slide{
-  margin-right: 165px !important;
+  margin-right: 18px !important;
+}
+
+.Red_More {
+  width: 300px !important;
+  margin-bottom: 20px !important;
 }
 
 .Products{
@@ -1660,7 +1665,7 @@ section.About_Us .row{
 }
 
 aside.sidebar-overlay.active {
-  width: 350px;
+  width: 100%;
 }
 
 aside.sidebar-overlay {
